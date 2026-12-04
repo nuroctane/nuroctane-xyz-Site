@@ -6,7 +6,7 @@
 - [[#Mind, Belief & Inner Work|Mind, Belief & Inner Work]] (56)
 - [[#Action, Discipline & Mastery|Action, Discipline & Mastery]] (108)
 - [[#Creativity, Purpose & Expression|Creativity, Purpose & Expression]] (32)
-- [[#Love, Relationships & Boundaries|Love, Relationships & Boundaries]] (110)
+- [[#Love, Relationships & Boundaries|Love, Relationships & Boundaries]] (111)
 - [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (68)
 - [[#Body, Emotion & Nervous System|Body, Emotion & Nervous System]] (83)
 - [[#Work, Wealth & Value|Work, Wealth & Value]] (53)
@@ -1873,6 +1873,9 @@ _Love, friendship, projection, intimacy, standards, rejection, and who gets acce
 
 > Worse men than you have solved bigger problems than yours.
 > — @dhh
+
+> Something I’ve noticed is that all guys, even the scummiest ones, have a code. They all have red lines they won’t cross, norms of behavior they endeavour to uphold. Whereas all women will literally do anything, given the right incentives. They don’t have any permanent red lines.
+> — @aimeeterese
 
 ## Shadow, Discernment & Protection
 
