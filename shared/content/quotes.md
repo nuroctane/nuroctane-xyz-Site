@@ -7,7 +7,7 @@
 - [[#Action, Discipline & Mastery|Action, Discipline & Mastery]] (108)
 - [[#Creativity, Purpose & Expression|Creativity, Purpose & Expression]] (32)
 - [[#Love, Relationships & Boundaries|Love, Relationships & Boundaries]] (111)
-- [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (68)
+- [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (69)
 - [[#Body, Emotion & Nervous System|Body, Emotion & Nervous System]] (83)
 - [[#Work, Wealth & Value|Work, Wealth & Value]] (53)
 - [[#Life, Joy & Meaning|Life, Joy & Meaning]] (67)
@@ -2090,6 +2090,12 @@ _Enemies, manipulation, resentment, power, spiritual attack, discernment, and en
 
 > Inflammation is the root of all evil
 > — @soUltraviolet
+
+> Something very important I’ve learned recently if you are ever targeted by someone for a smear campaign, especially on social media,
+> DO NOT RESPOND
+> Don’t try to explain publicly what is being done to you or by whom it’s being done by. Don’t say anything. It only makes it look like a mutual conflict and it becomes more complicated to sort it out later.
+> Just observe and record and save it in a file for law-enforcement.
+> — @Ryan_Daigler
 
 ## Body, Emotion & Nervous System
 
