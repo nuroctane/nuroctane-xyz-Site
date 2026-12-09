@@ -1,6 +1,6 @@
 ## Index
 - [[#Faith, God & Surrender|Faith, God & Surrender]] (54)
-- [[#Reality, Consciousness & Perception|Reality, Consciousness & Perception]] (31)
+- [[#Reality, Consciousness & Perception|Reality, Consciousness & Perception]] (32)
 - [[#Manifestation, Desire & Abundance|Manifestation, Desire & Abundance]] (60)
 - [[#Self, Identity & Awakening|Self, Identity & Awakening]] (82)
 - [[#Mind, Belief & Inner Work|Mind, Belief & Inner Work]] (56)
@@ -297,6 +297,9 @@ _Consciousness, time, illusion, energy, synchronicity, metaphysics, and the arch
 > 
 > If your cells produce energy via light and your thoughts generate said light, your thoughts can directly affect your body through that same mechanism built in your cells too. I remember an example given in 'The Law of One' of how the emotion of anger can cause cells to go out of control and eventually lead to cancer in the body. The fascinating part? Cancer cells are known for altering how their mitochondria produce energy. Can’t make this shit up lol. If healthy mitochondrion stores a 'pure' light signal, your thought patterns that chronically disrupt this signal can push your cells entirely off course. A steady, coherent state of mind supports the signal instead, which in turn supports your physical health. Once again, it's all beautifully interconnected for those with the eyes to see it!
 > — @legitimatetiger
+
+> I've seen people who had curled up and withered inside instantly unfurl and bloom the moment they were truly noticed. gaze is an act of creation
+> — @lichthauch
 
 ## Manifestation, Desire & Abundance
 
