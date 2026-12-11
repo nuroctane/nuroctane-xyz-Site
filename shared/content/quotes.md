@@ -4,7 +4,7 @@
 - [[#Manifestation, Desire & Abundance|Manifestation, Desire & Abundance]] (61)
 - [[#Self, Identity & Awakening|Self, Identity & Awakening]] (82)
 - [[#Mind, Belief & Inner Work|Mind, Belief & Inner Work]] (56)
-- [[#Action, Discipline & Mastery|Action, Discipline & Mastery]] (108)
+- [[#Action, Discipline & Mastery|Action, Discipline & Mastery]] (109)
 - [[#Creativity, Purpose & Expression|Creativity, Purpose & Expression]] (32)
 - [[#Love, Relationships & Boundaries|Love, Relationships & Boundaries]] (111)
 - [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (69)
@@ -1363,6 +1363,17 @@ _Doing the hard thing, skill, courage, habits, decisions, focus, and embodied mo
 
 > I don't focus on my prior wins or losses, I focus on finding the win that makes them all look like losses
 > — @genic0n
+
+> One of the most important lessons I've had to learn in my life is that forward momentum is just about the most important thing in accomplishing anything.
+> 
+> A cold start is just about the most difficult thing you can do. Doesn't matter what it is, first martial arts lesson, first line of code for your start-up, first ...
+> 
+> Overcoming the inertia of starting is almost always going to be the hardest part of doing anything difficult and worthwhile. Once you get started, you have momentum.
+> 
+> Showing up the second time is a lot easier. Showing up the third time is much easier than the second. By the time you've shown up for the 100th times, it's a habit. It barely consumes effort.
+> 
+> This implies that so much of life is just deciding what you would like to accomplish, consciously paying the activation energy to start, and keep the momentum alive until you get what you want.
+> — @systematicls
 
 ## Creativity, Purpose & Expression
 
