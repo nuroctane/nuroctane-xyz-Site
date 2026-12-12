@@ -9,7 +9,7 @@
 - [[#Love, Relationships & Boundaries|Love, Relationships & Boundaries]] (111)
 - [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (69)
 - [[#Body, Emotion & Nervous System|Body, Emotion & Nervous System]] (83)
-- [[#Work, Wealth & Value|Work, Wealth & Value]] (53)
+- [[#Work, Wealth & Value|Work, Wealth & Value]] (54)
 - [[#Life, Joy & Meaning|Life, Joy & Meaning]] (67)
 
 ## Faith, God & Surrender
@@ -2686,6 +2686,25 @@ _Money, career, value creation, leverage, spending, wealth, and worldly stewards
 > 
 > I’m sure today many many people fell back many ledges, and many died falling to the ground.
 > — @BobLoukas
+
+> 研究女人，是底层翻身最快的钥匙。
+> 
+> 这个社会是不让你研究女人的。因为它是最快速让社会底层崛起的关键钥匙。一旦你觉醒、把女人研究透了，就很可能脱离系统控制，来抢占其他人本来就不多的社会资源。
+> 
+> 一个男人如果开始研究女人，很快就会明白女人，也明白世界。每一个真正成功的男人，都要研究一下女人，理解女人背后的规则。把它当做一种底层攀爬的工具，通过女人这个社会角色，去观察情感资源、经济流动、身份杠杆，以及认知分层的运行逻辑。
+> 
+> 看懂了女人，就看懂了整个社会怎么运转。比如你看一个城市发不发达，只需在繁华路段走一圈，看美女的密度就知道了。哪里资源多、选择多，哪里的美女就越多、越集中；反之亦然。女人对资源的嗅觉，远远领先于多数男人。
+> 
+> 所有男人出问题，90%以上都和女人有关：被困在婚姻里，被感情拖垮，被情绪剥削，被财产分割。是什么让那些在职场上杀伐果断的男人，在女人面前全线崩盘？因为他们压根没意识到，女人才是这一切博弈背后的系统接口。
+> 
+> 你不理解女人，根本看不到整个社会系统是怎么设计的。甚至还以为自己被爱了，结果被榨干了，都搞不清楚为什么。
+> 
+> 在现实主流价值观里，永远要你顺从、牺牲、无条件付出，把男人搞成工具性人格。而对女人，则不停强化她们的情绪能力、社交直觉和“外贸资本”，潜移默化告诉她们：你值得更好的，你应该选更强的。
+> 
+> 于是你就看到，男女在情感市场上，一个加码，一个毫无反抗力，形成彻底的认知不对称。
+> 
+> 研究女人，是破解系统的密码。越早懂这个道理，就越明白女人的本质就是明白社会，明白洗脑，明白舆论，明白系统的底层逻辑。
+> — @DavidzhuLife
 
 ## Life, Joy & Meaning
 
