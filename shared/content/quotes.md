@@ -7,7 +7,7 @@
 - [[#Action, Discipline & Mastery|Action, Discipline & Mastery]] (109)
 - [[#Creativity, Purpose & Expression|Creativity, Purpose & Expression]] (32)
 - [[#Love, Relationships & Boundaries|Love, Relationships & Boundaries]] (111)
-- [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (69)
+- [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (70)
 - [[#Body, Emotion & Nervous System|Body, Emotion & Nervous System]] (83)
 - [[#Work, Wealth & Value|Work, Wealth & Value]] (54)
 - [[#Life, Joy & Meaning|Life, Joy & Meaning]] (67)
@@ -2113,6 +2113,17 @@ _Enemies, manipulation, resentment, power, spiritual attack, discernment, and en
 > Don’t try to explain publicly what is being done to you or by whom it’s being done by. Don’t say anything. It only makes it look like a mutual conflict and it becomes more complicated to sort it out later.
 > Just observe and record and save it in a file for law-enforcement.
 > — @Ryan_Daigler
+
+> Life is rigged.
+> 
+> you have two options: you can cry about it or you can rig it in your favor
+> 
+> I have never met a successful person who has a victim mindset
+> 
+> in genealogy of morals Nietzsche talks about how weak and oppressed people create new moral frameworks as a coping mechanisms in which traditional values like "strength" and "wealth" are subverted and seen as morally bad and "weak" and "poor" become morally just
+> 
+> Every good thing and every bad thing that happens to you is YOUR fault and your life won't improve until you take radical acceptance of your actions
+> — @VERYKOOLLUKEY
 
 ## Body, Emotion & Nervous System
 
