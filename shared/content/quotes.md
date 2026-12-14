@@ -1,7 +1,7 @@
 ## Index
 - [[#Faith, God & Surrender|Faith, God & Surrender]] (54)
 - [[#Reality, Consciousness & Perception|Reality, Consciousness & Perception]] (32)
-- [[#Manifestation, Desire & Abundance|Manifestation, Desire & Abundance]] (61)
+- [[#Manifestation, Desire & Abundance|Manifestation, Desire & Abundance]] (62)
 - [[#Self, Identity & Awakening|Self, Identity & Awakening]] (82)
 - [[#Mind, Belief & Inner Work|Mind, Belief & Inner Work]] (56)
 - [[#Action, Discipline & Mastery|Action, Discipline & Mastery]] (109)
@@ -508,6 +508,9 @@ _Imagination, intention, frequency, prosperity, timelines, desire, and allowing 
 
 > 永远不要把自己当成受害者，无论遇到多大的困境，都不要觉得自己很可怜，要时常觉得自己很厉害，多看见一路咬牙坚持的自己。没有什么难关是你跨不过去的，生活本就是逢山开路，遇水架桥。只要那颗不服输的心脏依旧跳动，重新站起来也只是时间问题。你要相信，凡事发生皆有利于我，事与愿违必是另有安排。
 > — @luoan_sun
+
+> When you feel good, the world responds favorably to you. Things go well. It is indistinguishable from luck, and maybe it is luck. It's hard to tell if it comes as a direct result of what you do, or if there is an energetic response that travels a million miles a second
+> — @brainenergy4me
 
 ## Self, Identity & Awakening
 
