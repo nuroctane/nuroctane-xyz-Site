@@ -10,8 +10,7 @@
 $ErrorActionPreference = 'Stop'
 
 $venv = Join-Path $env:LOCALAPPDATA 'nuroctane\quotes-venv'
-$uv = Join-Path $env:LOCALAPPDATA 'hermes\bin\uv.exe'
-if (-not (Test-Path $uv)) { $uv = (Get-Command uv -ErrorAction Stop).Source }
+$uv = (Get-Command uv -ErrorAction Stop).Source
 
 New-Item -ItemType Directory -Force (Split-Path $venv) | Out-Null
 & $uv venv --python 3.12 --allow-existing $venv

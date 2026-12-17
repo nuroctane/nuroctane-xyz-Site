@@ -17,7 +17,7 @@ from quote_categories import SECTIONS, categorize, validate_taxonomy
 
 
 HERMES_INGEST = (
-    Path(os.environ.get("LOCALAPPDATA", "")) / "hermes" / "scripts" / "ingest-quotes.py"
+    Path(os.environ.get("NUROCTANE_QUOTE_SCRIPTS", r"C:\Users\david\Scripts\raindrop-quotes")) / "ingest-quotes.py"
 )
 
 

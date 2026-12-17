@@ -36,8 +36,7 @@ from pathlib import Path
 
 
 REPO_ROOT = Path(r"C:\Users\david\Laboratory\nuroctane.xyz")
-HERMES_ROOT = Path(os.environ.get("LOCALAPPDATA", "")) / "hermes"
-HERMES_SCRIPTS = HERMES_ROOT / "scripts"
+HERMES_SCRIPTS = Path(os.environ.get("NUROCTANE_QUOTE_SCRIPTS", r"C:\Users\david\Scripts\raindrop-quotes"))  # standalone; Hermes is uninstalled
 # The pipeline's own venv (scripts/install-quotes-venv.ps1). Hermes deleted its
 # venv when it moved to a bundled runtime, so it is only a legacy fallback.
 PYTHON_CANDIDATES = [
@@ -45,7 +44,6 @@ PYTHON_CANDIDATES = [
     for p in (
         os.environ.get("NUROCTANE_QUOTES_PYTHON", ""),
         str(Path(os.environ.get("LOCALAPPDATA", "")) / "nuroctane" / "quotes-venv" / "Scripts" / "python.exe"),
-        str(HERMES_ROOT / "hermes-agent" / "venv" / "Scripts" / "python.exe"),
     )
     if p
 ]

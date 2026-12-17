@@ -21,9 +21,6 @@ Set sh  = CreateObject("WScript.Shell")
 
 repoRoot = "C:\Users\david\Laboratory\nuroctane.xyz"
 hermesPy = sh.ExpandEnvironmentStrings("%LOCALAPPDATA%") & "\nuroctane\quotes-venv\Scripts\python.exe"
-If Not fso.FileExists(hermesPy) Then
-  hermesPy = "C:\Users\david\AppData\Local\hermes\hermes-agent\venv\Scripts\python.exe"
-End If
 pipelineScript = repoRoot & "\scripts\quotes-pipeline.py"
 ps1 = repoRoot & "\scripts\poll-sync.ps1"
 

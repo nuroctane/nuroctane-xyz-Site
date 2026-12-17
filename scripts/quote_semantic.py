@@ -35,12 +35,12 @@ def _local_appdata() -> Path:
 MODEL_DIR = Path(
     os.environ.get(
         "NUROCTANE_QUOTE_MODEL_DIR",
-        str(_local_appdata() / "hermes" / "models" / "quote-semantic"),
+        str(_local_appdata() / "nuroctane" / "models" / "quote-semantic"),
     )
 )
 MODEL_PATH = MODEL_DIR / "model.onnx"
 TOKENIZER_PATH = MODEL_DIR / "tokenizer.json"
-CACHE_PATH = _local_appdata() / "hermes" / "cache" / "quote-semantic-centroids.npz"
+CACHE_PATH = _local_appdata() / "nuroctane" / "cache" / "quote-semantic-centroids.npz"
 
 
 class SemanticModelError(RuntimeError):

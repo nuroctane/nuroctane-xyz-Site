@@ -207,9 +207,7 @@ def _raindrop_token() -> Optional[str]:
         if val:
             return val
     env_paths = (
-        Path(os.environ.get("LOCALAPPDATA", "")) / "hermes" / ".env",
-        Path(os.environ.get("LOCALAPPDATA", "")) / "hermes" / "scripts" / ".env",
-        Path(os.environ.get("LOCALAPPDATA", "")) / "hermes" / "scripts" / "raindrop.token",
+        Path(os.environ.get("NUROCTANE_QUOTE_SCRIPTS", r"C:\Users\david\Scripts\raindrop-quotes")) / ".env",
     )
     for path in env_paths:
         if not path.is_file():

@@ -41,7 +41,7 @@ USER_AGENT = "nuroctane-quotes-pipeline"
 
 
 def load_sync():
-    source = Path(os.environ.get("LOCALAPPDATA", "")) / "hermes/scripts/sync-quotes.py"
+    source = Path(os.environ.get("NUROCTANE_QUOTE_SCRIPTS", r"C:\Users\david\Scripts\raindrop-quotes")) / "sync-quotes.py"
     sys.path.insert(0, str(source.parent))
     module = types.ModuleType("hermes_sync_quotes_blackboard")
     module.__file__ = str(source)
