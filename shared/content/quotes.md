@@ -1,5 +1,5 @@
 ## Index
-- [[#Faith, God & Surrender|Faith, God & Surrender]] (54)
+- [[#Faith, God & Surrender|Faith, God & Surrender]] (55)
 - [[#Reality, Consciousness & Perception|Reality, Consciousness & Perception]] (32)
 - [[#Manifestation, Desire & Abundance|Manifestation, Desire & Abundance]] (62)
 - [[#Self, Identity & Awakening|Self, Identity & Awakening]] (82)
@@ -200,6 +200,9 @@ _Prayer, grace, divine timing, sacred responsibility, surrender, and the metaphy
 
 > I am a comet I am a fist wrapped in blood I am the arrow I am protected I am unconquerable I answer to only God I am a child’s lightning laughter I am the adrenaline coursing through my blood I am a bullet I hurtle my entire being towards the goal I am fury I am patient I am true
 > — @200milxp
+
+> Before making any consequential decisions, take a minute, a piece of paper, and a moment in prayer to separate what you know, what you hope for, and what you fear
+> — @augustusdelano
 
 ## Reality, Consciousness & Perception
 
