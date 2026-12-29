@@ -10,7 +10,7 @@
 - [[#Shadow, Discernment & Protection|Shadow, Discernment & Protection]] (70)
 - [[#Body, Emotion & Nervous System|Body, Emotion & Nervous System]] (83)
 - [[#Work, Wealth & Value|Work, Wealth & Value]] (54)
-- [[#Life, Joy & Meaning|Life, Joy & Meaning]] (67)
+- [[#Life, Joy & Meaning|Life, Joy & Meaning]] (68)
 
 ## Faith, God & Surrender
 
@@ -2948,4 +2948,11 @@ _Presence, change, beauty, mortality, play, gratitude, paradox, and what makes a
 
 > say this with me: I swear I will look forward to my life, even if it meant my death. no more sadness. no more pathos. all my misery had been up to this point self-imposed. no one was responsible but I. and now it is high time I drain it dry, weak, dead. I am the determiner of my destiny; the guardian of this terribly precious vehicle that is my body and mind. I will not allow for person, thought, memory, or stimulus to pierce through me. my shield is high and my spirit impenetrable. I am joy. I am joy. I am joy.
 > — @BlondB00
+
+> 说个暴论
+> 
+> 真诚一般是向上的，只有比你强的人才能感受到你的真诚
+> 
+> 千万不要向下，他们认知不够只会觉得你傻
+> — @marter798
 
